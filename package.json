@@ -7,10 +7,10 @@
     "start": "node server.js"
   },
   "engines": {
-    "node": ">=18.0.0"
+    "node": ">=20.0.0"
   },
   "dependencies": {
-    "@whiskeysockets/baileys": "^6.7.0",
+    "@whiskeysockets/baileys": "^7.2.4",
     "express": "^4.19.2",
     "pino": "^9.1.0"
   },
